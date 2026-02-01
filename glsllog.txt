@@ -1,0 +1,7 @@
+
+ERROR: 0:57: 'vMCposition' : undeclared identifier 
+ERROR: 0:58: 'texture' : no matching overloaded function found (using implicit conversion) 
+ERROR: 0:58: 'texture' : function is not known 
+ERROR: 0:57: 'assign' :  cannot convert from 'const highp float' to '4-component vector of highp float'
+
+
